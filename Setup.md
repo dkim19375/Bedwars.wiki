@@ -61,4 +61,6 @@ To save the game, simply run `/bedwars save`. If you see this message:
 
 then you're all set! You can use `/bedwars list` to see all your games, `/bedwars join BedwarsGame` to join the game, `/bedwars quickjoin` to join a starting (or random) game, and more! Be sure to check out the commands page.
 
+If you want to change the minimum/maximum players, just run `/bedwars setup minplayers 2` or `/bedwars setup maxplayers 2`.
+
 If you want to edit the game, simply run `/bedwars edit BedwarsGame`. Make sure to save it afterwards, or else your hard work will be lost..
