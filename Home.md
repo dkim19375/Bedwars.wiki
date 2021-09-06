@@ -9,4 +9,4 @@ If you want more in-depth information, you can check out these parts of the wiki
 * [PlaceholderAPI placeholders](https://github.com/dkim19375/Bedwars/wiki/PlaceholderAPI-Placeholders)
 
 ## Support
-You can visit the discord server here: https://discord.gg/sAffWxZ
+You can visit the discord server here: https://discord.gg/sAffWxZ. Please ping @dkim19375, I'd be happy to help! (Just don't spam it 😄)
