@@ -12,3 +12,29 @@ dependencies {
     // or implementation fileTree('../libs')
 }
 ```
+The API is found here: [me.dkim19375.bedwars.api](https://github.com/dkim19375/Bedwars/tree/master/api/src/main/java/me/dkim19375/bedwars/api)
+
+To use it, first add Bedwars to your `plugin.yml`: 
+```yml
+depend: 
+  - Bedwars # use this if you want to require Bedwars
+softdepend:
+  - Bedwars # use this if you want Bedwars to be optional
+```
+To use it, first get the API: 
+```java
+final BedwarsAPI api = BedwarsAPIProvider.getAPI(); // This will error if the plugin is not installed/enabled or if you didn't follow the step above!
+```
+Then, you can look at [BedwarsAPI.java](https://github.com/dkim19375/Bedwars/blob/master/api/src/main/java/me/dkim19375/bedwars/api/BedwarsAPI.java) to view the main API.
+
+There are also events you can listen to: [me.dkim19375.bedwars.api.event](https://github.com/dkim19375/Bedwars/tree/master/api/src/main/java/me/dkim19375/bedwars/api/event)
+
+Example usage of the API:
+```java
+final BedwarsAPI api = BedwarsAPIProvider.getAPI();
+for (final BedwarsGameAPI game : api.getGames().values()) {
+    game.broadcast("Hello!");
+}
+```
+
+Remember to look at the API package: [me.dkim19375.bedwars.api](https://github.com/dkim19375/Bedwars/tree/master/api/src/main/java/me/dkim19375/bedwars/api)! I've tried my best to include everything that you'd need 😄
