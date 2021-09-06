@@ -5,9 +5,9 @@ If you want to see how to setup a bedwars game, click here! (TODO)
 
 ## Information
 If you want more in-depth information, you can check out these parts of the wiki: (TODO)
-* Commands and Permissions
-* PlaceholderAPI placeholders
-* Configuration
+* [Commands and Permissions](https://github.com/dkim19375/Bedwars/wiki/Commands-and-Permissions)
+* [PlaceholderAPI placeholders](https://github.com/dkim19375/Bedwars/wiki/PlaceholderAPI-Placeholders)
+* [Configuration](https://github.com/dkim19375/Bedwars/wiki/Configuration)
 
 ## Support
 You can visit the discord server here: https://discord.gg/sAffWxZ
