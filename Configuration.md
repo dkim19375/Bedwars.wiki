@@ -234,6 +234,18 @@ item:
   cost: 5
 ```
 would require you to have 5 iron ingots to purchase the item.
+## Name
+Key: `name`
+
+Required: `true`
+
+This is a user-friendly name for your item. It will not be shown on the item itself.
+
+For example:
+```yaml
+item:
+  name: 'Custom Item Name'
+```
 ## Display Name
 Key: `display-name`
 
