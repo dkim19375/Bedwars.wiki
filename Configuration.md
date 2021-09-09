@@ -1,13 +1,13 @@
 # Configuration
-This section explains parts of the config that might not have been easy to 
+This section explains parts of the config that might not have been easy to
 explain in the file itself (in the comments)
 
-Most of the `config.yml` is already explained in the comments, 
+Most of the `config.yml` is already explained in the comments,
 so for questions about the `config.yml` please join the discord server :)
 
 **The information below will be about the `shop.yml`.**
 
-Note: By default, it should have the default items in Hypixel, 
+Note: By default, it should have the default items in Hypixel,
 if you notice something missing or changed, please let me know!
 
 The structure of the `shop.yml` is like this:
@@ -17,7 +17,7 @@ item-name:
 another-item-name:
   details: values
 ```
-For example, for wool: 
+For example, for wool:
 ```yaml
 wool:
   slot: 19
@@ -30,11 +30,11 @@ wool:
 ```
 The name is `wool`, with the details being `slot`, `material`, etc.
 
-There are a variety of options that you can configure your item with. 
+There are a variety of options that you can configure your item with.
 
 Below I explain every configuration option with this information:
 - Key: The configuration key, for example above `slot` or `material` would both be keys.
-- Required: `true`/`false`, True meaning that you will need this or else the item will not show. False means that it is optional. 
+- Required: `true`/`false`, True meaning that you will need this or else the item will not show. False means that it is optional.
 - Description: Information about the option, such as what to put the value as.
 
 **IMPORTANT: Examples are not complete - they are just meant to show you how to use the configuration option.**
@@ -50,13 +50,13 @@ Required: `true` (both)
 
 `row` requires a number - the row, and `column` requires a number - the column.
 
-Example: 
+Example:
 ```yaml
 item:
   row: 3
   column: 2
 ```
-In the GUI, it would be positioned like this: 
+In the GUI, it would be positioned like this:
 ```
 -  -  -  -  -  -  -  -  -
 -  -  -  -  -  -  -  -  -
@@ -76,12 +76,12 @@ You can also use the slot number.
 
 It starts from the top left, then goes towards the right side.
 
-Example: 
+Example:
 ```yaml
 item:
   slot: 19
 ```
-In the GUI, it would be positioned like this: 
+In the GUI, it would be positioned like this:
 ```
 -  -  -  -  -  -  -  -  -
 -  -  -  -  -  -  -  -  -
@@ -97,7 +97,7 @@ Required: `true`
 
 The `material` allows you to change the item type.
 
-For example: 
+For example:
 ```yaml
 item:
   material: 'WOOL'
@@ -121,7 +121,7 @@ Required: `true`
 
 The `amount` changes the amount of items given when bought.
 
-For example: 
+For example:
 ```yaml
 item:
   amount: 5
@@ -139,7 +139,7 @@ For example:
 item: 
   potion-type: 'STRENGTH'
 ```
-will give a strength potion. 
+will give a strength potion.
 
 For a list of all the potion types, you may look on one of these website:
 
@@ -158,7 +158,7 @@ Required: `false` (Only required if the item is a potion)
 
 This specifies the potion amplifier.
 
-For example: 
+For example:
 ```yaml
 item:
   potion-amplifier: 2
@@ -246,6 +246,20 @@ For example:
 item:
   display-name: '&cCustom Item Name'
 ```
+## Lore
+Key: `lore`
+
+Required: `false`
+
+This changes the lore of the item.
+
+For example:
+```yaml
+item:
+  lore: 
+    - 'Line 1 of the lore'
+    - '&cSome red lore too'
+```
 ## Permanent
 Key: `permanent`
 
@@ -273,7 +287,7 @@ Required: `false`
 
 This lets you choose an item that you will receive if you die with the item.
 
-For example: 
+For example:
 ```yaml
 wooden-pickaxe:
   material: 'WOOD_PICKAXE'
@@ -295,7 +309,7 @@ item:
   commands:
     - 'msg %player_name% Thank you for buying this item!'
 ```
-will run `msg player Thank you for buying this item!` through console 
+will run `msg player Thank you for buying this item!` through console
 (Remember that you do not use `/` for console commands!).
 ## Cosmetic Items
 Key: `cosmetic`
