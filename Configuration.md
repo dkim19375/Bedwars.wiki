@@ -237,7 +237,7 @@ would require you to have 5 iron ingots to purchase the item.
 ## Name
 Key: `name`
 
-Required: `true`
+Required: `false`
 
 This is a user-friendly name for your item. It will not be shown on the item itself.
 
