@@ -34,7 +34,7 @@ There are a variety of options that you can configure your item with.
 
 Below I explain every configuration option with this information:
 - Key: The configuration key, for example above `slot` or `material` would both be keys.
-- Required: True/False, True meaning that you will need this or else the item will not show. False means that it is optional. 
+- Required: `true`/`false`, True meaning that you will need this or else the item will not show. False means that it is optional. 
 - Description: Information about the option, such as what to put the value as.
 
 **IMPORTANT: Examples are not complete - they are just meant to show you how to use the configuration option.**
@@ -46,7 +46,7 @@ This can be configured in two ways:
 ### Rows/Columns
 Keys: `row` and `column`
 
-Required: True (both)
+Required: `true` (both)
 
 `row` requires a number - the row, and `column` requires a number - the column.
 
@@ -68,7 +68,7 @@ In the GUI, it would be positioned like this:
 ### Slot Number
 Key: `slot`
 
-Required: True
+Required: `true`
 
 You can also use the slot number.
 
@@ -93,7 +93,7 @@ In the GUI, it would be positioned like this:
 ## Material / Item Type
 Key: `material`
 
-Required: True
+Required: `true`
 
 The `material` allows you to change the item type.
 
@@ -117,7 +117,7 @@ show the `material`s for `1.8.8`.
 ## Amount
 Key: `amount`
 
-Required: True
+Required: `true`
 
 The `amount` changes the amount of items given when bought.
 
@@ -130,7 +130,7 @@ would give 5 of the items specified.
 ## Potion Type
 Key: `potion-type`
 
-Required: False (Only required if the item is a potion)
+Required: `false` (Only required if the item is a potion)
 
 This specifies what the potion effect will be.
 
@@ -154,7 +154,7 @@ show the potion effect types for `1.8.8`.
 ## Potion Amplifiers
 Key: `potion-amplifier`
 
-Required: False (Only required if the item is a potion)
+Required: `false` (Only required if the item is a potion)
 
 This specifies the potion amplifier.
 
@@ -167,7 +167,7 @@ would give a potion with the level 2. (Speed 2 for example)
 ## Potion Duration
 Key: `potion-duration`
 
-Required: False (Only required if the item is a potion)
+Required: `false` (Only required if the item is a potion)
 
 This specifies how long the potion will last **in ticks**.
 
@@ -182,7 +182,7 @@ would give a potion that lasts 30 seconds, since 30 seconds * 20 = 600 ticks.
 ## Enchants
 Key: `enchants`
 
-Required: False
+Required: `false`
 
 This lets you apply different enchantments to the item.
 
@@ -208,7 +208,7 @@ show the enchants for `1.8.8`.
 ## Cost
 Key: `cost`
 
-Required: True
+Required: `true`
 
 This specifies the cost for the item when bought.
 
@@ -221,7 +221,7 @@ would require you to have 5 of an item (ex: iron ingots) to purchase the item.
 ## Cost Item
 Key: `cost-item`
 
-Required: True
+Required: `true`
 
 This specifies the cost item type.
 
@@ -237,7 +237,7 @@ would require you to have 5 iron ingots to purchase the item.
 ## Display Name
 Key: `display-name`
 
-Required: False
+Required: `false`
 
 This changes the name of the item from its default name (such as turning "Wooden Sword" into "Weak Sword")
 
@@ -249,19 +249,19 @@ item:
 ## Permanent
 Key: `permanent`
 
-Required: False
+Required: `false`
 
 This means that once you die, if you had the item on death, you will keep it on spawn.
 ## Default on Spawn
 Key: `default-on-spawn`
 
-Required: False
+Required: `false`
 
 This means that once you spawn, you will always receive this item. This is used for items such as the wooden sword.
 ## Item Category
 Key: `item-category`
 
-Required: True
+Required: `true`
 
 This specifies the shop category the item will be in.
 
@@ -269,7 +269,7 @@ Available categories: `BLOCKS`, `MELEE`, `ARMOR`, `TOOLS`, `RANGED`, `POTIONS`, 
 ## Downgrade
 Key: `downgrade`
 
-Required: False
+Required: `false`
 
 This lets you choose an item that you will receive if you die with the item.
 
@@ -285,7 +285,7 @@ means that if you die with a stone pickaxe, you will get the wooden pickaxe.
 ## Commands
 Key: `commands`
 
-Required: False
+Required: `false`
 
 This lets you run commands when you purchase an item.
 
@@ -300,7 +300,7 @@ will run `msg player Thank you for buying this item!` through console
 ## Cosmetic Items
 Key: `cosmetic`
 
-Required: False
+Required: `false`
 
 This lets you add items to the GUI that you cannot purchase.
 
@@ -312,7 +312,7 @@ item:
 ## Special Items
 Key: `special-type`
 
-Required: False
+Required: `false`
 
 This lets you set an item as a special item.
 
