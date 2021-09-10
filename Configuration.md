@@ -349,3 +349,27 @@ For example:
 item:
   special-type: 'BED_BUGS'
 ```
+## Mob types
+Key: `mob-type`
+
+Required: `false`
+
+This lets you change the mob type of the mob egg. The material must be `MONSTER_EGG` though.
+
+For example:
+```yaml
+item:
+  mob-type: 'IRON_GOLEM'
+```
+would give an Iron Golem egg 
+
+For a list of all the mob types, you may look on one of these website:
+
+Latest version: https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/entity/EntityType.html#enum.constant.summary
+
+Other version than latest: https://helpch.at/docs/VERSION/org/bukkit/entity/EntityType.html#enum.constant.summary
+
+Make sure to replace `VERSION` with the server version.
+
+For example, https://helpch.at/docs/1.8.8/org/bukkit/entity/EntityType.html#enum.constant.summary
+show the mob types for `1.8.8`.
