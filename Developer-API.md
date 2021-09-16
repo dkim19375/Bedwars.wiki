@@ -1,28 +1,56 @@
+![Maven Central](https://img.shields.io/maven-central/v/io.github.dkim19375/bedwars?label=maven%20central)
+![Dev Builds (Sonatype Snapshots)](https://img.shields.io/nexus/s/io.github.dkim19375/bedwars?label=sonatype%20%28snapshots%29&server=https%3A%2F%2Fs01.oss.sonatype.org)
 # Developer API
 An API for this plugin is written in Java so that anyone can access it! :)
 ## Importing into your project
-Maven Central will not be used for now, since I'm running into issues due to this being part-plugin and part-api.
+There are multiple ways to import the API into your project.
 
-However, you can download the API jar from here: https://github.com/dkim19375/Bedwars/actions/workflows/gradle_api.yml, click the latest workflow (will be the first row under "x workflow runs"), then scroll down to "Artifacts".
+The recommended method is with maven central/sonatype snapshots.
+### Maven central/Sonatype snapshots
 
-For gradle (recommended), add this to your `build.gradle`: 
+Note: The versions are listed at the top of the page.
+
+With gradle:
 ```groovy
+repositories {
+    mavenCentral() // for releases
+    maven { url = 'https://s01.oss.sonatype.org/content/repositories/snapshots/' } // for snapshots
+}
 dependencies {
-    implementation files('Bedwars-API-1.0.0.jar')
-    // or implementation fileTree('../libs')
+    compileOnly 'io.github.dkim19375:bedwars:VERSION' // ex: compileOnly 'io.github.dkim19375:bedwars:1.0-SNAPSHOT'
 }
 ```
+Or with maven: 
+```xml
+<repositories>
+    <repository>
+        <id>repo</id>
+        <url>https://s01.oss.sonatype.org/content/repositories/snapshots/</url> <!-- for snapshots -->
+    </repository>
+</repositories>
+
+<dependency>
+    <groupId>io.github.dkim19375</groupId>
+    <artifactId>bedwars</artifactId>
+    <version>VERSION</version> <!-- ex: 1.0-SNAPSHOT -->
+</dependency>
+```
+
+### Manual JAR Importing
+If you do not use maven or gradle, you can download the API jar from here: 
+https://github.com/dkim19375/Bedwars/actions/workflows/gradle_api.yml, 
+click the latest workflow (will be the first row under "x workflow runs"), then scroll down to "Artifacts".
 ## Using the API
 The API is found here: [me.dkim19375.bedwars.api](https://github.com/dkim19375/Bedwars/tree/master/api/src/main/java/me/dkim19375/bedwars/api)
 
-To use it, first add Bedwars to your `plugin.yml`: 
+To use it, first add Bedwars to your `plugin.yml`:
 ```yml
 depend: 
   - Bedwars # use this if you want to require Bedwars
 softdepend:
   - Bedwars # use this if you want Bedwars to be optional
 ```
-To use it, first get the API: 
+To use it, first get the API:
 ```java
 final BedwarsAPI api = BedwarsAPIProvider.getAPI(); // This will error if the plugin is not installed/enabled or if you didn't follow the step above!
 ```
