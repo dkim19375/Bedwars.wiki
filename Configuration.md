@@ -361,7 +361,7 @@ For example:
 item:
   mob-type: 'IRON_GOLEM'
 ```
-would give an Iron Golem egg 
+would give an Iron Golem egg
 
 For a list of all the mob types, you may look on one of these website:
 
@@ -373,3 +373,58 @@ Make sure to replace `VERSION` with the server version.
 
 For example, https://helpch.at/docs/1.8.8/org/bukkit/entity/EntityType.html#enum.constant.summary
 show the mob types for `1.8.8`.
+## Weights
+Key: `weight`, `weight-category`
+
+Required: `false`
+
+This lets you customize actions when getting items if you already have a certain item. 
+
+This could be useful in some cases, such as pickaxe/axes.
+
+For example:
+```yaml
+item:
+  weight: 1 # Defaults to 0
+  weight-category: 'category'
+```
+## Weight messages
+Key: `weight-message`
+
+Required: `false`
+
+This lets you customize the message sent when trying to get an item prevented by weights
+
+For example:
+```yaml
+item:
+  weight-message: '&cYou cannot get this item since you already have another item!'
+```
+## Weight auto-remove
+Key: `weight-autoremove`
+
+Required: `false`
+
+Automatically removes lower weighted items when buying a higher weighted item.
+
+Useful for cases like tools.
+
+For example:
+```yaml
+item:
+  weight-autoremove: true
+```
+## Weight prevention
+Key: `weight-prevent`
+
+Required: `false`
+
+Prevents you from getting lower weighted items if you have a higher weighted item
+
+Useful for cases like tools.
+
+For example:
+```yaml
+item:
+  weight-prevent: true # default to false
+```
